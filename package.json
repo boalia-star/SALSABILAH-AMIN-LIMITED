@@ -1,18 +1,21 @@
 {
-  "name": "salsabilah-amin-empires-ltd",
+  "name": "salsabilah-amin-limited",
   "version": "1.0.0",
-  "description": "Enterprise Backend & AI Orchestration Hub for Salsabilah Amin Empires Ltd",
-  "main": "index.js",
+  "description": "Enterprise Backend & AI Orchestration Hub for Salsabilah Amin Limited",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
   "scripts": {
-    "start": "node index.js",
-    "dev": "nodemon index.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "check": "node --check server.js"
   },
   "keywords": [
     "node",
     "express",
     "backend",
-    "ai-first",
+    "pos",
     "salsabilah"
   ],
   "author": "MD. AL AMIN SOHAG (boaliahat-star)",
@@ -20,7 +23,6 @@
   "dependencies": {
     "cors": "^2.8.5",
     "dotenv": "^16.4.5",
-    "express": "^4.19.2",
-    "mongoose": "^8.3.1"
+    "express": "^4.19.2"
   }
 }

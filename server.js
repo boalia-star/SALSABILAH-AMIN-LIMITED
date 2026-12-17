@@ -236,7 +236,7 @@ const validateProductInput = (body, isUpdate = false) => {
 app.get('/api/health', (req, res) => {
     res.json({
         status: 'success',
-        entity: 'Salsabilah Amin Empires Ltd & S.R. Electronics Park',
+        entity: 'Salsabilah Amin Limited & S.R. Electronics Park',
         message: 'POS & Automated Ledger Backend Gateway Active',
         authConfigured: Boolean(API_KEY),
         timestamp: new Date().toISOString()
@@ -246,7 +246,7 @@ app.get('/api/health', (req, res) => {
 app.get('/', (req, res) => {
     res.json({
         status: 'success',
-        entity: 'Salsabilah Amin Empires Ltd & S.R. Electronics Park',
+        entity: 'Salsabilah Amin Limited & S.R. Electronics Park',
         message: 'POS & Automated Ledger Backend Gateway Active',
         health: '/api/health',
         timestamp: new Date().toISOString()

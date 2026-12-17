@@ -261,7 +261,7 @@ def build_parser() -> argparse.ArgumentParser:
     )
     parser.add_argument(
         "--company-name",
-        default=os.getenv("BENEFICIARY_NAME", "S.R. Electronics Park"),
+        default=os.getenv("BENEFICIARY_NAME", "S.R. Electronics Park / Salsabilah Amin Limited"),
         help="Company/entity name (or set BENEFICIARY_NAME env var).",
     )
     parser.add_argument(

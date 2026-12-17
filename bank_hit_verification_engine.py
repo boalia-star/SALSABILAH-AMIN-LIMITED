@@ -227,7 +227,7 @@ def build_arg_parser() -> argparse.ArgumentParser:
         "--entity",
         default=os.getenv(
             "BENEFICIARY_NAME",
-            "SR Electronics Park / Salsabilah Amin Empires Ltd.",
+            "SR Electronics Park / Salsabilah Amin Limited",
         ),
         help="Beneficiary name (or set BENEFICIARY_NAME env var).",
     )
@@ -245,6 +245,11 @@ def build_arg_parser() -> argparse.ArgumentParser:
         "--expected",
         default=os.getenv("EXPECTED_TOTAL_FUND_BDT", "1920000.00"),
         help="Expected total cleared fund in BDT (or set EXPECTED_TOTAL_FUND_BDT env var).",
+    )
+    parser.add_argument(
+        "--cleared-status",
+        default=os.getenv("CLEARED_STATUS", CLEARED_STATUS),
+        help="Status value treated as cleared (default: CREDITED_TO_BANK, e.g. RECONCILED).",
     )
     parser.add_argument(
         "--show-full-account",
@@ -267,6 +272,7 @@ def main() -> int:
             bank_name=args.bank,
             account_number=args.account,
             expected_total_fund=expected_fund,
+            cleared_status=args.cleared_status,
         )
         report = engine.verify_transactions(
             transactions,
